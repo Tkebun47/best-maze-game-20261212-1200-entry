@@ -14,8 +14,8 @@ export const RUNES_PER_LEVEL = 3;
 export const PLAYER_SPEED = 178;      // px/s walking
 export const SPRINT_SPEED = 272;      // px/s with Shift while stamina lasts
 export const PLAYER_RADIUS = 14;
-export const COMPASS_TIME = 2.6;      // seconds the lantern compass needle stays lit
-export const COMPASS_COOLDOWN = 6;    // seconds before it can be lit again
+export const COMPASS_TIME = 3.0;      // seconds the lantern compass needle stays lit
+export const COMPASS_COOLDOWN = 5;    // seconds before it can be lit again
 export const WISP_PENALTY = 5;        // seconds added when a wisp catches you
 
 export const PALETTE = {

@@ -14,7 +14,7 @@ Your lantern light reveals the maze as you walk: explored paths stay dimly lit o
 |---|---|
 | **WASD / Arrow keys** | Walk (smooth, not tile-hopping) |
 | **Shift** | Sprint (drains stamina) |
-| **Space / Right-click** | Lantern compass — a golden needle points to the gate (6s cooldown) |
+| **Space / Right-click** | Lantern compass — a golden needle points to the gate for 3s (5s cooldown) |
 | **Left-click** | Drop a golden marker pin |
 | **P / Esc** | Pause |
 | **R** | Restart level |
